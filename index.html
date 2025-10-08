@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🤖 Judge the Bot – Responsible AI Inspector</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0077cc;
+      --secondary: #00bfa6;
+      --bg: #f4f7fa;
+      --text: #1a1a1a;
+      --card-bg: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 2rem;
+      max-width: 800px;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      color: var(--primary);
+    }
+
+    header p {
+      font-size: 1.05rem;
+      color: #444;
+    }
+
+    .case {
+      background: var(--card-bg);
+      max-width: 800px;
+      width: 100%;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      border-radius: 1rem;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .case:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    }
+
+    .case h2 {
+      font-size: 1.4rem;
+      color: var(--secondary);
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section {
+      margin-bottom: 1.25rem;
+    }
+
+    .section h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .section p {
+      font-size: 0.98rem;
+      color: #333;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      color: #666;
+      padding-top: 1rem;
+      border-top: 1px solid #ddd;
+      max-width: 800px;
+      width: 100%;
+    }
+
+    .emoji {
+      font-size: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🤖 Judge the Bot</h1>
+    <p>As the 🕵️‍♂️ <strong>Responsible AI Inspector</strong>, your mission is to spot issues in real-world AI systems — and suggest smarter, fairer fixes!</p>
+  </header>
+
+  <section class="case">
+    <h2>📋 Case 1: Hiring Bot</h2>
+    <div class="section">
+      <h3><span class="emoji">🧠</span> What’s happening</h3>
+      <p>A company uses an AI tool to screen job applications. It automatically filters out resumes with career gaps, often affecting women returning from maternity leave.</p>
+    </div>
+    <div class="section">
+      <h3><span class="emoji">⚠️</span> What’s problematic</h3>
+      <p>This creates <strong>gender bias</strong>, reducing fair opportunities for qualified applicants. It also lacks transparency — applicants don’t know why they were rejected.</p>
+    </div>
+    <div class="section">
+      <h3><span class="emoji">💡</span> Improvement idea</h3>
+      <p>Regularly audit the algorithm for bias, include human oversight for flagged resumes, and make rejection criteria clear to applicants.</p>
+    </div>
+  </section>
+
+  <section class="case">
+    <h2>🎓 Case 2: School Proctoring AI</h2>
+    <div class="section">
+      <h3><span class="emoji">🧠</span> What’s happening</h3>
+      <p>A school uses an AI system to monitor students during online exams. The system flags students for "cheating" based on unusual eye movements.</p>
+    </div>
+    <div class="section">
+      <h3><span class="emoji">⚠️</span> What’s problematic</h3>
+      <p>It often <strong>misidentifies neurodivergent students</strong>, leading to unfair accusations. The criteria for flagging are not explained to students.</p>
+    </div>
+    <div class="section">
+      <h3><span class="emoji">💡</span> Improvement idea</h3>
+      <p>Use AI only as a support tool, not the final decision-maker. Provide clear explanations, allow appeals, and consider diverse student behaviors in the model design.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Judge the Bot — Responsible AI Assignment</p>
+  </footer>
+</body>
+</html>
